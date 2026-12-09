@@ -1,11 +1,11 @@
 import React, { useEffect, useState } from 'react';
 import { Globe, Menu, X } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
-
+const logoPath = `${import.meta.env.BASE_URL}images/onir-logo.png`;
 export function OnirLogo({ footer = false }) {
   return (
     <img
-      src="/images/onir-logo.png"
+      src={logoPath}
       alt="Onir for Media Production"
       className={`brand-logo-img ${footer ? 'footer-size' : ''}`}
     />
